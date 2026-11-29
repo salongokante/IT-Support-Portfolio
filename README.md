@@ -1,119 +1,179 @@
-# Project 5 – Network Troubleshooting Fundamentals
 
-> **Portfolio lab project.** This is a learning exercise, not a claim that the work was performed in a real employer environment. Update this document with your own results after completing each exercise.
+# Salongo Kante | IT Support Specialist Portfolio
 
-## 1. Scenario
-A user says they are connected to Wi-Fi but cannot open websites. You must determine whether the issue is local connectivity, IP configuration, DNS, gateway access or a wider service problem.
+## Professional Profile
 
-## 2. Objective
-Practise a repeatable network troubleshooting sequence using built-in Windows tools.
+IT professional with a background in IT support, 
+networking, Microsoft technologies and cybersecurity.
 
-## 3. Tools and technologies
-- Windows 11
-- Command Prompt or Windows Terminal
-- PowerShell
-- A home/lab network you are authorized to test
+Educated in IT Security Development at EC Utbildning 
+in Gothenburg, Sweden, with practical experience in 
+IT support, IT security and Microsoft cloud environments.
 
-## 4. Practical exercises
-### 1. Inspect IP configuration
-Run `ipconfig /all`. Identify IPv4 address, subnet mask, default gateway and DNS servers. Do not publish your public IP or sensitive network details.
+I am currently developing my technical portfolio through
+hands-on projects, troubleshooting exercises and simulated
+IT support incidents.
 
-**My notes / result:**
+## Technical Skills
 
-- What I observed:
-- What I did:
-- Outcome:
-- What I learned:
+### IT Support & Infrastructure
+- First-line and second-line IT support
+- Windows 10 and Windows 11
+- Hardware and software troubleshooting
+- Incident and problem management
+- Windows Server fundamentals
+- ITIL service management
 
-### 2. Test the local network stack
-Run `ping 127.0.0.1`. Explain what this loopback test checks.
+### Microsoft & Cloud Technologies
+- Microsoft 365
+- Microsoft Azure
+- Microsoft Entra ID
+- Active Directory
+- Microsoft Intune
+- Microsoft Defender
 
-**My notes / result:**
+### Networking
+- TCP/IP
+- DNS and DHCP
+- IPv4 addressing and subnetting
+- Network connectivity troubleshooting
+- Network configuration
+- Cisco networking fundamentals
 
-- What I observed:
-- What I did:
-- Outcome:
-- What I learned:
+### Cybersecurity
+- Endpoint security
+- Vulnerability management fundamentals
+- Identity and access management
+- NIS2 Directive
+- ISO 27001
+- GDPR
+- Governance, Risk and Compliance (GRC)
 
-### 3. Test the default gateway
-Ping your default gateway from the `ipconfig` output, if permitted. Record whether replies are received.
+## Professional Experience
 
-**My notes / result:**
+### GetIT Nordic
+Junior IT Security Developer – Internship (LIA)
+December 2024 – May 2025
 
-- What I observed:
-- What I did:
-- Outcome:
-- What I learned:
+- Supported NIS2 readiness activities.
+- Worked with Microsoft cloud and security technologies.
+- Participated in endpoint and identity management activities.
+- Supported security assessments and documentation.
+- Developed knowledge of Microsoft Defender, Intune,
+  Entra ID and Azure security.
 
-### 4. Test internet reachability
-Run `ping 1.1.1.1` if your network permits ICMP. Explain that a failed ping alone does not prove the internet is down.
+### Orange Mali
+IT Support / IT Administration
+2010 – 2013
 
-**My notes / result:**
+- First-line and second-line technical support.
+- User account and access administration.
+- Active Directory support.
+- Hardware, software and network troubleshooting.
 
-- What I observed:
-- What I did:
-- Outcome:
-- What I learned:
+### ABB Kabeldon
+Production and Technical Assembly
+2017 – 2025
 
-### 5. Test DNS
-Run `nslookup example.com`. Record the DNS server used and whether a name resolves.
+- Technical production and electrical assembly.
+- Quality control and structured problem-solving.
+- Teamwork in an industrial environment.
 
-**My notes / result:**
+## Education
 
-- What I observed:
-- What I did:
-- Outcome:
-- What I learned:
+### EC Utbildning – Gothenburg, Sweden
 
-### 6. Trace a route
-Run `tracert example.com`. Explain that some hops may not reply because routers can filter traceroute traffic.
+IT Security Developer (IT-säkerhetsutvecklare)
 
-**My notes / result:**
+2023 – 2025 | 400 YH Credits
 
-- What I observed:
-- What I did:
-- Outcome:
-- What I learned:
+Areas of study:
 
-### 7. Build a decision tree
-Create a flow: check Wi-Fi/cable → IP address → gateway → external IP → DNS → browser/proxy/VPN → escalate.
+- Cybersecurity
+- Network security
+- Cloud security
+- IT infrastructure
+- Information security
+- Risk management
+- Microsoft technologies
 
-**My notes / result:**
+## Certifications
 
-- What I observed:
-- What I did:
-- Outcome:
-- What I learned:
-## 5. Evidence to collect
-- [ ] Redacted `ipconfig /all` notes (do not publish full MAC or private network details).
-- [ ] Command outputs for ping and nslookup with sensitive details removed.
-- [ ] A network troubleshooting flowchart.
-- [ ] A short explanation of what each test proves and does not prove.
+- Microsoft Certified: Azure Fundamentals (AZ-900)
+- Microsoft IT Support Specialist Professional Certificate
+- Google Cybersecurity Professional Certificate
+- Google Technical Support Fundamentals
+- ITIL 4
+- NIS2 Professional
+- ISO 27001 Associate
 
-## 6. Troubleshooting record
+### Continuous Learning
 
-| Date | Symptom / task | Checks performed | Finding | Action | Outcome |
-|---|---|---|---|---|---|
-| YYYY-MM-DD | | | | | |
+- Cisco CCNA (200-301)
+- Microsoft Azure Administration
+- Windows Server Administration
+- Microsoft Intune and Modern Workplace
 
-## 7. What success looks like
-You can distinguish common connectivity and DNS symptoms, run basic commands and avoid drawing conclusions from one test alone.
+## Practical IT Projects
 
-## 8. Reflection
+| Project | Description | Status |
+|---|---|---|
+| 01 – Windows 11 Support | System diagnostics and troubleshooting | Lab completed |
+| 02 – Microsoft 365 | Microsoft 365 support and administration | Planned |
+| 03 – Active Directory & Entra ID | Identity and access management | Planned |
+| 04 – Microsoft Intune | Endpoint and device management | Planned |
+| [05 – Network Troubleshooting](./05-Network-Troubleshooting) | TCP/IP, DNS, DHCP and connectivity troubleshooting | Completed |
+| 06 – IT Security | Endpoint security and security troubleshooting | Planned |
 
-- What was easy?
-- What was difficult?
-- What would I do differently next time?
-- What would I escalate to a senior technician?
+## Featured Project – Network Troubleshooting
 
-## 9. References
+This practical project demonstrates:
 
-- Add the official documentation and learning resources you actually used.
+- Network configuration analysis
+- Local network connectivity testing
+- Internet connectivity verification
+- DNS resolution troubleshooting
+- Traceroute analysis
+- Simulated IT support incident management
+- Root cause identification
+- Technical documentation
 
-## 10. Completion status
+A simulated DNS configuration failure was successfully
+diagnosed, resolved and verified.
 
-- [ ] Read the scenario
-- [ ] Completed the practical exercises
-- [ ] Added my own notes and results
-- [ ] Added redacted evidence
-- [ ] Reviewed the project for accuracy
+[View Project 5](./05-Network-Troubleshooting)
+
+## Languages
+
+- Swedish
+- English
+- French
+- Norwegian
+- German
+
+## Career Interests
+
+- IT Support Specialist
+- Service Desk Technician
+- Onsite IT Technician
+- IT Infrastructure Technician
+- Junior System Administrator
+- Modern Workplace Technician
+- Junior Cloud Administrator
+- Junior Cybersecurity Specialist
+
+## Contact
+
+Location: Sweden
+
+GitHub: https://github.com/salongokante
+
+Open to professional opportunities in IT support,
+infrastructure, networking and cybersecurity.
+
+---
+
+This portfolio contains practical home lab exercises,
+technical documentation and simulated IT support incidents
+designed to demonstrate my technical capabilities and
+continuous professional development.
