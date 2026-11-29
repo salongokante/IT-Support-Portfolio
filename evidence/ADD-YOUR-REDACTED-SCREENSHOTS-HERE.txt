@@ -1,0 +1,3 @@
+Save your own screenshots and diagrams in this folder after completing the lab.
+Remove names, email addresses, tenant IDs, serial numbers, public IPs, tokens and other sensitive information.
+Never upload passwords, recovery codes, private keys or real customer data.
