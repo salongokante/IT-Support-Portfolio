@@ -54,6 +54,11 @@ Results:
 - Account locked: True
 - Failed password count: 5
 - Password expired: False
+- #### Evidence: Active Directory Account Status
+
+The PowerShell investigation confirmed that the user account was enabled but locked, with five failed password attempts.
+
+![Active Directory account locked investigation](02-AD-Account-Locked.png)
 
 ### Step 2: Investigate Security Events
 
