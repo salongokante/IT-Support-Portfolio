@@ -26,8 +26,8 @@ support environment.
 ### Screenshot: Original IT Support Ticket
 
 The following screenshot shows the original support ticket used in this Active Directory troubleshooting simulation.
+![Active Directory ticket overview](AD201-Ticket-Overview.png)
 
-![Active Directory ticket details](AD201-Ticket-Overview.png)
 A finance department user reported that their Active Directory
 account was being locked several times per day following
 a password change.
