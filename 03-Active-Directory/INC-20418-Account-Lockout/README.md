@@ -183,7 +183,7 @@ After completing the troubleshooting and verification, I documented the incident
 
 ![Final ticket closure showing resolution and documentation results](08-AD-Ticket-Resolved.png)
 
-## 8. Technologies Used
+Technologies Used
 
 - Microsoft Active Directory
 - Windows PowerShell
