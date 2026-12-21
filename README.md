@@ -120,7 +120,7 @@ Areas of study:
 |---|---|---|
 | 01 – Windows 11 Support | System diagnostics and troubleshooting | Lab completed |
 | 02 – Microsoft 365 | Microsoft 365 support and administration | Planned |
-| 03 – Active Directory & Entra ID | Identity and access management | Planned |
+| [03 – Active Directory Support](./03-Active-Directory/INC-20418-Account-Lockout) | Account lockout investigation, PowerShell troubleshooting and incident resolution | Completed simulation |
 | 04 – Microsoft Intune | Endpoint and device management | Planned |
 | [05 – Network Troubleshooting](./05-Network-Troubleshooting) | TCP/IP, DNS, DHCP and connectivity troubleshooting | Completed |
 | 06 – IT Security | Endpoint security and security troubleshooting | Planned |
