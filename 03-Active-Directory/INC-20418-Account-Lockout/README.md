@@ -69,6 +69,12 @@ Executed:
 The Windows Security Event Log identified FS-SCAN01
 as the source of repeated account lockouts.
 
+#### Evidence: Windows Security Event ID 4740
+
+The security logs identified FS-SCAN01 as the source of repeated account lockouts affecting mgarcia.
+
+![Windows Security Event ID 4740 showing account lockout source](03-AD-Security-Event-4740.png)
+
 ### Step 3: Investigate Scheduled Tasks
 
 Executed:
@@ -81,6 +87,12 @@ The investigation revealed that ScanToFinance:
 - Used the affected user's account.
 - Had outdated saved credentials.
 - Continued attempting authentication after the password change.
+
+#### Evidence: Scheduled Task Root Cause Investigation
+
+The investigation identified ScanToFinance as the scheduled task responsible for repeated authentication failures. The task used the affected user's account with outdated saved credentials.
+
+![Scheduled task investigation showing outdated user credentials](04-AD-Scheduled-Task-Investigation.png)
 
 ## 4. Root Cause
 
@@ -102,6 +114,12 @@ Result:
 
 ScanToFinance was successfully disabled.
 
+
+#### Evidence: Scheduled Task Disabled
+
+The ScanToFinance scheduled task was successfully disabled to stop repeated authentication failures caused by outdated credentials.
+
+![PowerShell confirmation showing ScanToFinance disabled](05-AD-Scheduled-Task-Disabled.png)
 ### Step 2: Unlock the User Account
 
 Executed:
@@ -111,6 +129,12 @@ Executed:
 Result:
 
 The account was successfully unlocked.
+
+#### Evidence: Active Directory Account Unlocked
+
+After stopping the repeated authentication failures, I used PowerShell to unlock the affected Active Directory account.
+
+![PowerShell showing successful Active Directory account unlock](06-AD-Account-Unlocked.png)
 
 ## 6. Verification
 
@@ -126,6 +150,12 @@ Results:
 
 The simulator confirmed that the account remained unlocked.
 
+### Evidence: Account Recovery Verification
+
+PowerShell verification confirmed that the Active Directory account was enabled, unlocked, and had a failed password count of zero.
+
+![Active Directory account verification showing LockedOut False](07-AD-Account-Verification.png)
+
 ## 7. Follow-Up Actions
 
 The scheduled task was disabled to prevent further
@@ -139,6 +169,19 @@ The server owner must:
 4. Re-enable the scheduled task.
 
 The scanning service was not restored during this exercise.
+
+## 8. Ticket Closure and Documentation
+
+After completing the troubleshooting and verification, I documented the incident and closed ticket INC-20418 in the IT support simulator.
+
+**Resolution code:** Root cause removed  
+**Work note:** 4/4  
+**User communication:** 5/5  
+**Final score:** 90 points  
+
+### Evidence: Final Ticket Resolution
+
+![Final ticket closure showing resolution and documentation results](08-AD-Ticket-Resolved.png)
 
 ## 8. Technologies Used
 
