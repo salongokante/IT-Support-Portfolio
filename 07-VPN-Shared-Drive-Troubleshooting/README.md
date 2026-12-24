@@ -145,3 +145,25 @@ training and portfolio development.
 
 It does not represent a production incident
 at a real employer.
+
+---
+
+## 11. Troubleshooting Evidence
+
+### 1. Initial Incident Report
+![Initial Incident](evidence/01-Incident-Overview.png.jpeg)
+
+### 2. Remote Desktop Connection
+![Remote Desktop](evidence/RemoteConnectiontoClientMachin.jpeg)
+
+### 3. VPN Disconnected
+![VPN Disconnected](evidence/02-VPN-Disconnected.png)
+
+### 4. VPN Connected
+![VPN Connected](evidence/03-VPN-Connected.png)
+
+### 5. Shared Drive Verification
+![Shared Drive Verification](evidence/04-Shared-Drive-Verification.png)
+
+### 6. Ticket Resolution
+![Resolved Ticket](evidence/TicketClose-Resolution.png)
