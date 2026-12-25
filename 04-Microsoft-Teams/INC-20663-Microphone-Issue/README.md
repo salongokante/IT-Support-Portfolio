@@ -19,7 +19,7 @@ The issue was affecting business communication and scheduled customer calls.
 
 I investigated the incident using PowerShell and Windows audio settings.
 
-First, I listed the available audio devices:
+First, I listed the available audio device:
 
 ```powershell
 Get-AudioDevice -List
