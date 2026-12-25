@@ -120,11 +120,11 @@ Areas of study:
 |---|---|---|
 | 01 – Windows 11 Support | System diagnostics and troubleshooting | Lab completed |
 | 02 – Microsoft 365 | Microsoft 365 support and administration | Planned |
-| [03 – Active Directory Support](./03-Active-Directory/INC-20418-Account-Lockout) | Account lockout investigation, PowerShell troubleshooting and incident resolution | Completed simulation |
+| [03 – Active Directory Support](./03-Active-Directory/INC-20418-Account-Lockout) | Account lockout investigation, PowerShell troubleshooting and incident resolution | Completed |
 | 04 – Microsoft Intune | Endpoint and device management | Planned |
 | [05 – Network Troubleshooting](./05-Network-Troubleshooting) | TCP/IP, DNS, DHCP and connectivity troubleshooting | Completed |
 | 06 – IT Security | Endpoint security and security troubleshooting | Planned |
-
+| 07 – Microsoft Teams Troubleshooting | [Microphone issue investigation and resolution](04-Microsoft-Teams/INC-20663-Microphone-Issue/README.md) using PowerShell, Windows audio settings and Teams | completed |
 ## Featured Project – Network Troubleshooting
 
 This practical project demonstrates:
