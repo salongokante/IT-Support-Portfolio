@@ -42,3 +42,34 @@ Set-AudioDevice -Index 4
 ```
 
 I then verified the configuration:
+
+## 8. Troubleshooting Evidence
+
+The following screenshots document my investigation and resolution of this simulated Microsoft Teams incident.
+
+### 1. Initial Incident
+![Initial Incident](01-Initial-Incident.png)
+
+
+### 2. Audio Device Investigation
+![Audio Devices Before Fix](03-Audio-Devices-Before-Fix.png)
+
+
+### 3. Microphone Configuration
+![Jabra Microphone Selected](04-Jabra-Microphone-Selected.png)
+
+
+### 4. Configuration Verification
+![Microphone Verification](05-Microphone-Verification.png)
+
+
+### 5. Microphone Input Test
+![Microphone Input Test](06-Microphone-Input-Test.png)
+
+
+### 6. Successful Microphone Test
+![Microphone Test Success](06-Microphone-Test-Success.png)
+
+
+### 7. Incident Resolution
+![Ticket Resolution](09-Ticket-Resolution-Documentation.png)
